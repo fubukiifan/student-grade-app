@@ -36,7 +36,7 @@ with col1:
 
 with col2:
     web_grade = st.number_input(
-        "💻 Web бағдарламалау",
+        "💻 C++ esepter",
         min_value=0,
         max_value=100,
         value=0
